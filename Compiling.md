@@ -8,9 +8,9 @@ IF and only IF you change the assembly code for the SD/IDE-EXI/USBGecko re-direc
 
 4.) To build Swiss now with all the latest patch codes, we simply enter cube\swiss and execute:
 
-make
-elf2dol swiss.elf swiss.dol
-d0lz swiss.dol swiss-lz.dol -m
+`make`
+`elf2dol swiss.elf swiss.dol`
+`d0lz swiss.dol swiss-lz.dol -m`
 
 (Where d0lz is softdev's Dollz compressor)
 
