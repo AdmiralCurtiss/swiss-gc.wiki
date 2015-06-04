@@ -6,6 +6,10 @@ IF and only IF you change the assembly code for the SD/IDE-EXI/USBGecko re-direc
 
 3.) Swiss uses a custom libfat with fragmentation support. Make sure to build the latest in cube\libfat-frag\ and to use that library instead of the standard libfat lib (put it in your libogc libs dir)
 
+Also: http://www.gc-forever.com/forums/viewtopic.php?t=502
+
+  r33+ doesn't has build errors. You need to compile libfat-frag and overwrite the fat.h,libfatversion.h, and libfat.a in devkitPro\libogc. You need to copy the vgcogc.ld in the downloaded swiss source code to devkitPro\devkitPPC\powerpc-eabi\lib\vgcogc.ld
+
 4.) To build Swiss now with all the latest patch codes, we simply enter cube\swiss and execute:
 
 `make`
